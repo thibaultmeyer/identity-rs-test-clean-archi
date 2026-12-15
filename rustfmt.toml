@@ -1,0 +1,12 @@
+# Run rustfmt with this config (it should be picked up automatically).
+style_edition = "2024"
+
+chain_width = 80
+group_imports = "StdExternalCrate"
+imports_granularity = "Module"
+max_width = 120
+merge_derives = false
+normalize_comments = true
+reorder_imports = true
+use_field_init_shorthand = true
+use_small_heuristics = "Max"

@@ -1,0 +1,17 @@
+[package]
+name = "identity-domain"
+publish = false
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[lib]
+name = "identity_domain"
+path = "src/lib.rs"
+
+[dependencies]
+chrono = "0.4.46"
+
+[dev-dependencies]
+rstest.workspace = true

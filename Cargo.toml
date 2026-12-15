@@ -1,0 +1,47 @@
+[profile.release]
+lto = true
+strip = true
+
+[workspace]
+resolver = "2"
+members = [
+    "crates/domain",
+    "crates/application",
+    "crates/infrastructure",
+    "crates/presentation",
+]
+default-members = ["crates/presentation"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+authors = ["Thibault"]
+license = "MIT"
+
+[workspace.dependencies]
+# Application
+identity-application = { path = "crates/application" }
+identity-domain = { path = "crates/domain" }
+identity-infrastructure = { path = "crates/infrastructure" }
+
+# Dependencies
+axum = "0.8.9"
+bcrypt = "0.19.3"
+chrono = { version = "0.4.46", features = ["serde"] }
+config = "0.15.27"
+diesel = { version = "2.4.1", features = ["chrono", "r2d2", "postgres", "sqlite"] }
+diesel_migrations = { version = "2.4.0", features = ["postgres", "sqlite"] }
+dotenvy = "0.15.7"
+futures-util = { version = "0.3.34", features = ["std"] }
+r2d2 = "0.8.10"
+rstest = "0.29.1"
+serde = { version = "1.0.230", features = ["derive"] }
+tokio = { version = "1.54.2", features = ["rt-multi-thread", "signal"] }
+tokio-util = "0.7.20"
+tracing = "0.1.45"
+tracing-subscriber = { version = "0.3.23", features = ["env-filter", "json", "fmt"] }
+uuid = { version = "1", features = ["v4"] }
+
+# Backend SGDB ("*" = laise Cargo choisir la version compatible avec le reste des dependencies)
+pq-sys = { version = "*", features = ["bundled"] }
+libsqlite3-sys = { version = "*", features = ["bundled"] }

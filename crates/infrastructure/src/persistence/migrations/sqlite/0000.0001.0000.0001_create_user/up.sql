@@ -1,0 +1,25 @@
+CREATE TABLE USERS
+(
+    ID         VARCHAR(44) PRIMARY KEY,
+    FIRST_NAME VARCHAR(35),
+    LAST_NAME  VARCHAR(35),
+    USERNAME   VARCHAR(35),
+    PASSWORD   VARCHAR(70),
+    CREATED_AT TIMESTAMP
+);
+
+INSERT INTO USERS
+VALUES ('fa9cb735-8b40-4aa7-95f3-7502f1626430',
+        'Robert',
+        'Ledoux',
+        'ROBERTLEDOUX',
+        '$2b$12$G0qFHRINPaPmJ6XL/8EeaeM5BplWlmSVVDT0wqlm8xVgXV8o8/KsS',
+        '2026-12-12 12:00:00.000');
+
+INSERT INTO USERS
+VALUES ('8e4eef91-3908-46bc-a0dd-e37ae7f45e59',
+        'Celeste',
+        'Ledoux',
+        'CELESTELEDOUX',
+        '$2b$12$G0qFHRINPaPmJ6XL/8EeaeM5BplWlmSVVDT0wqlm8xVgXV8o8/KsS',
+        '2026-12-12 12:30:00.000');

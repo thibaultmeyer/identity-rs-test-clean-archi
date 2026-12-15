@@ -1,0 +1,20 @@
+[package]
+name = "identity-application"
+publish = false
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[lib]
+name = "identity_application"
+path = "src/lib.rs"
+
+[dependencies]
+chrono.workspace = true
+identity-domain.workspace = true
+tracing.workspace = true
+uuid.workspace = true
+
+[dev-dependencies]
+#rstest.workspace = true  # not yet used
